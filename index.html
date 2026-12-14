@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 仙台・山形冬季之旅</title>
+<style>
+:root{--ink:#10243e;--sub:#5b6b80;--blue:#2f7df6;--ice:#dff1ff;--bg:#f2f7fc;--card:#fff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:-apple-system,"Noto Sans TC","PingFang TC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:40px}
+.hero{position:relative;overflow:hidden;padding:48px 16px 60px;background:#0b1d4a;color:#fff}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:rgba(11,29,74,.4)}
+.snow{position:absolute;inset:-100% 0 0;z-index:1;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(3px 3px at 90px 80px,#fff,transparent),radial-gradient(2px 2px at 150px 20px,#fff9,transparent),radial-gradient(2px 2px at 60px 140px,#fff,transparent);background-size:180px 180px;animation:fall 14s linear infinite;opacity:.8}
+@keyframes fall{to{transform:translateY(100%)}}
+.glass{position:relative;z-index:2;max-width:560px;margin:auto;padding:22px 18px;text-align:center;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:24px;box-shadow:0 10px 40px rgba(0,0,0,.2)}
+.glass h1{font-size:22px;line-height:1.35}.glass p{opacity:.9;margin-top:6px}
+.cd{display:flex;gap:8px;justify-content:center;margin:16px 0 10px}
+.cd div{min-width:62px;padding:8px 4px;border-radius:14px;background:rgba(255,255,255,.25)}
+.cd b{display:block;font-size:26px;font-variant-numeric:tabular-nums}.cd span{font-size:12px}
+.pill{display:inline-block;margin:4px 3px;padding:4px 12px;border-radius:99px;background:rgba(255,255,255,.28);font-size:13px}
+nav{position:sticky;top:10px;z-index:9;margin:-26px 10px 0;padding:6px;display:flex;gap:6px;overflow-x:auto;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-radius:99px;box-shadow:0 6px 20px rgba(20,60,120,.18);scrollbar-width:none}
+nav a{flex:none;padding:8px 14px;border-radius:99px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+nav a:active,nav a:hover{background:var(--blue);color:#fff}
+main{max-width:760px;margin:auto;padding:0 14px}
+section{margin-top:28px}h2{font-size:19px;margin-bottom:10px}
+.box{background:var(--card);border-radius:18px;padding:16px;box-shadow:0 4px 16px rgba(20,60,120,.08);margin-bottom:10px}
+.fl{display:flex;justify-content:space-between;align-items:center;text-align:center;gap:8px}
+.fl big{font-size:24px;font-weight:700;display:block}.fl small{color:var(--sub)}
+.warn{margin-top:12px;padding:8px 12px;border-radius:12px;background:#fff4d6;color:#8a5a00;font-size:14px}
+.row{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-width:none}
+.card{flex:none;width:240px;scroll-snap-align:start;background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 6px 18px rgba(20,60,120,.12)}
+.cv{position:relative;height:130px;background:#e3e9f1;overflow:hidden}
+.cv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cb{padding:12px 14px 14px}.cb h3{font-size:16px}.cb p{font-size:13px;color:var(--sub);margin:6px 0 10px}
+.tag{display:inline-block;margin:6px 4px 0 0;padding:2px 9px;border-radius:99px;background:var(--ice);color:#1c5fb8;font-size:12px}
+.map{display:inline-block;padding:6px 14px;border-radius:99px;background:var(--blue);color:#fff;text-decoration:none;font-size:13px}
+.wx{display:flex;gap:10px;overflow-x:auto}.wx div{flex:none;min-width:96px;text-align:center;padding:10px;border-radius:14px;background:var(--ice)}
+.wx b{font-size:18px;display:block}.note{font-size:13px;color:var(--sub);margin-top:8px}
+.dc{background:#e9f1fa;border-radius:22px;padding:16px 14px;margin-bottom:16px}
+.dc h3{font-size:20px}.sub{font-size:14px;color:var(--sub);margin:2px 0 10px}
+.sw{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.sw button{border:0;padding:7px 14px;border-radius:99px;background:#fff;color:var(--blue);font-weight:700;font-size:14px;cursor:pointer}
+.sw button.on{background:var(--blue);color:#fff}
+.yl{padding:10px 12px;border-radius:12px;background:#fff4c2;color:#7a5a00;font-size:13px;margin-bottom:10px}
+.st{background:#fff;border-radius:14px;padding:10px 14px;margin-bottom:8px;box-shadow:0 2px 8px rgba(20,60,120,.08)}
+.st .tm{color:var(--blue);font-weight:700;font-size:13px}
+.st h4{font-size:15px;margin:2px 0}
+.rq{display:inline-block;margin-left:6px;padding:0 7px;border:1px solid #e53935;color:#e53935;border-radius:6px;font-size:11px;font-weight:600;vertical-align:middle}
+.st p{font-size:13px;color:var(--sub);margin:2px 0 6px}
+.pg{height:14px;border-radius:99px;background:#dbe7f5;overflow:hidden}.pg i{display:block;height:100%;width:0;background:#2f7df6;transition:width .3s}
+.ck{display:flex;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid #eef2f7;font-size:14px;cursor:pointer}
+.ck input{width:20px;height:20px;accent-color:var(--blue);flex:none}.ck.done span{text-decoration:line-through;color:#9aa7b8}
+.rs{display:block;margin:6px auto 0;padding:10px 22px;border:0;border-radius:99px;background:#e53935;color:#fff;font-size:14px;cursor:pointer}
+.tip{background:var(--card);border-radius:18px;margin-bottom:10px;box-shadow:0 4px 16px rgba(20,60,120,.08)}
+.tip>button{all:unset;display:flex;justify-content:space-between;width:100%;box-sizing:border-box;padding:14px 16px;cursor:pointer;font-weight:700}
+.tip>button:after{content:"▾";transition:.2s}.tip.open>button:after{transform:rotate(180deg)}
+.body{display:none;padding:0 16px 14px;font-size:14px}.open>.body{display:block}
+footer{text-align:center;color:var(--sub);font-size:12px;margin-top:30px;padding:0 14px}
+</style>
+</head>
+<body>
+<header class="hero"><img alt="" referrerpolicy="no-referrer" src="https://wp-odai.wamazing.com/media/wp-content/uploads/sites/2/2023/09/zaoujuhyou_zao_17.jpg.webp" onerror="this.remove()"><div class="snow"></div>
+<div class="glass"><div style="font-size:13px;letter-spacing:2px">TOHOKU WINTER 2027</div>
+<h1>日本東北冬季之旅<br>仙台・藏王樹冰・松島・銀山溫泉</h1>
+<p>2027/2/14（日）– 2/18（四）</p>
+<div class="cd" id="cd"></div>
+<span class="pill">5天4夜</span><span class="pill">2 人</span><span class="pill">大眾交通</span></div></header>
+<nav>
+<a href="#flight">✈️ 航班</a><a href="#weather">🌤️ 天氣</a><a href="#spots">📍 景點</a><a href="#food">🍜 美食</a><a href="#hotel">🏨 住宿</a><a href="#plan">🗓️ 行程</a><a href="#check">✅ 清單</a><a href="#tips">💼 提醒</a>
+</nav>
+<main>
+<section id="flight"><h2>✈️ 航班資訊</h2>
+<div class="box"><b>去程 BR118 · 2/14（日）</b><div class="fl"><div><big>10:15</big><small>桃園 TPE T2</small></div><div>✈️</div><div><big>14:25</big><small>仙台 SDJ</small></div></div>
+<div class="warn">⏰ 請於起飛前 2 小時（約 08:15）抵達桃園機場</div></div>
+<div class="box"><b>回程 BR117 · 2/18（四）</b><div class="fl"><div><big>16:15</big><small>仙台 SDJ</small></div><div>✈️</div><div><big>19:30</big><small>桃園 TPE T2</small></div></div>
+<div class="warn">⏰ 請於起飛前 2 小時（約 14:15）抵達仙台機場</div>
+<p class="note">以上為訂位資訊，出發前請再確認班機、行李額度與報到時間。</p></div></section>
+
+<section id="weather"><h2>🌤️ 天氣</h2><div class="box" id="wx">載入中…</div></section>
+<section id="spots"><h2>📍 景點</h2><div class="row" id="spotRow"></div></section>
+<section id="food"><h2>🍜 美食</h2><div class="row" id="foodRow"></div></section>
+<section id="hotel"><h2>🏨 住宿</h2><div class="row" id="hotelRow"></div></section>
+<section id="plan"><h2>🗓️ 每日行程</h2><div id="days"></div></section>
+<section id="check"><h2>✅ 行李與待辦清單</h2><div class="box"><b id="pt">已完成 0 / 0 項 (0%)</b><div class="pg" style="margin-top:8px"><i id="pb"></i></div></div><div id="cl"></div><button class="rs" id="rs" type="button">重設全部勾選</button></section>
+<section id="tips"><h2>💼 旅遊小提醒</h2><div id="tipList"></div></section>
+</main>
+<footer>行程時刻多為候選班次，出發前請務必核對官方時刻表。</footer>
+<script>
+var U="https://commons.wikimedia.org/wiki/Special:FilePath/";
+var W1=function(f){return f};
+function mp(q){return"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q)}
+var spots=[
+{n:"藏王樹冰",i:"https://wp-odai.wamazing.com/media/wp-content/uploads/sites/2/2023/09/zaoujuhyou_zao_17.jpg.webp",t:["樹冰","纜車"],d:"搭纜車賞樹冰，2/15 或 2/16 依山頂能見度與風勢擇一天前往。",q:"藏王纜車 山麓站"},
+{n:"銀山溫泉",i:"https://intranet.travel4u.com.tw/eWeb_t4u/IMGDB/002294/002297/002356/00070345.JPG",t:["雪景","夜間點燈"],d:"木造旅館與煤氣燈夜景，2/17 傍晚重點行程。",q:"銀山溫泉"},
+{n:"松島海岸",i:"https://www.bubu-jp.com/wp-content/uploads/2024/03/pixta_83867660_M.jpg",t:["遊船","五大堂","瑞巖寺"],d:"半日觀光：遊船、五大堂、瑞巖寺、圓通院。",q:"松島海岸站"},
+{n:"AER 展望台",i:"https://immian.com/wp-content/uploads/20180322232917_22.jpg",t:["免費","夜景"],d:"仙台站西口 AER 31 樓，免費眺望市區。",q:"AER 展望台 仙台"},
+{n:"仙台朝市",i:"https://img.letsgojp.com/2026/05/s23842876_m-1200x690.webp",t:["市場","早餐"],d:"最後一天逛市場、吃早餐、買伴手禮。",q:"仙台朝市"}];
+var foods=[
+{n:"仔虎 仙台站前店",i:"https://team-toranomon.com/wp/wp-content/uploads/2026/06/84d159a4c8b52ae54efb8c5a7bda408e.jpg",t:["米澤牛","已訂位"],d:"2/14 19:00，2 位，情人節燒肉晚餐。",q:"仔虎 仙台駅前店"},
+{n:"牛たん料理 閣 三越前店",i:"https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/8c/da/5e/caption.jpg?w=900&h=500&s=1",t:["牛舌","已訂位"],d:"2/17 11:30，2 位。牛舌たたき午餐可能不供應，需確認。",q:"牛たん料理 閣 三越前店"},
+{n:"善治郎 牛舌",i:"https://i0.wp.com/stancylife.com/wp-content/uploads/2025/04/batch_20250121_164250.jpg?resize=720%2C540&ssl=1",t:["炭烤牛舌","未訂位"],d:"預計 2/16 晚餐，牛舌通店不收預約，需預留排隊時間。",q:"善治郎 仙台站 牛たん通り"},
+{n:"松島海鮮午餐",i:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQid1TEPn-Heqsct2BEG1aGH5IxhoRQSRacWx7OJ8tY-owngweRnPbppok&s=10",t:["海鮮","牡蠣"],d:"2/16 週二部分牡蠣小屋可能公休，可改選一般海鮮餐廳。",q:"松島海岸 海鮮 レストラン"}];
+var hotels=[{n:"三井花園飯店仙台",i:"https://ak-d.tripcdn.com/images/1mc6612000kjuzx0hCEF5_R_960_660_R5_D.webp",t:["連住4晚","大浴場"],d:"青葉區本町2-4-6。廣瀨通站步行1分、仙台站西口約12分；18樓大浴場與露天浴池。入住15:00／退房11:00。",q:"三井ガーデンホテル仙台"}];
+function cards(id,a){document.getElementById(id).innerHTML=a.map(function(x){
+return'<div class="card"><div class="cv"><img referrerpolicy="no-referrer" loading="lazy" alt="'+x.n+'" src="'+W1(x.i)+'" onerror="this.hidden=true"></div><div class="cb"><h3>'+x.n+'</h3>'+x.t.map(function(t){return'<span class="tag">'+t+'</span>'}).join("")+'<p>'+x.d+'</p><a class="map" target="_blank" rel="noopener" href="'+mp(x.q)+'">📍 地圖</a></div></div>'}).join("")}
+cards("spotRow",spots);cards("foodRow",foods);cards("hotelRow",hotels);
+
+/* stop: [time,title,note,mapQuery,reserveTag] */
+var ZAO={n:"A 藏王樹冰",y:"藏王巴士需先預約；兩天都先保留車票，依「藏王山頂」能見度與風速決定出發日，並確認取消規定。",s:[
+["07:30","仙台站東口 76 號站牌候車","從飯店前往，需提早抵達","仙台站東口 巴士站"],
+["08:00","搭直達巴士前往藏王溫泉","約 1 小時 25 分，單程約 ¥2,800（以訂票頁為準）","仙台站東口 巴士站","待預約"],
+["09:25","步行至藏王纜車山麓站","步行約 10 分，並購票排隊","藏王纜車 山麓站"],
+["10:00","搭纜車賞樹冰、拍照","來回約 ¥4,400，現場購票；強風或低能見度可能停駛","藏王樹冰高原"],
+["12:00","藏王溫泉區午餐","快速用餐，避免影響回程巴士","藏王溫泉 巴士總站"],
+["13:00","溫泉街散步、足湯","彈性活動，排隊久可縮短","藏王溫泉 足湯"],
+["15:30","搭巴士返回仙台","16:55 抵達仙台站東口","藏王溫泉 巴士總站","待預約"]]};
+var MAT={n:"B 松島＋仙台購物",y:"要在「松島海岸站」下車，不是 JR 松島站。2/16 為週二，部分牡蠣小屋可能公休，不要設為必吃。",s:[
+["08:30","JR 仙石線往松島海岸","約 40 分，¥440，免預約","松島海岸站"],
+["09:20","松島灣遊船","約 50 分，依海象決定是否出航","松島灣 遊覽船 碼頭"],
+["10:15","五大堂與海岸散步","步行","五大堂"],
+["10:45","瑞巖寺","冬季開放時間較短，確認最後入場","瑞巖寺"],
+["11:30","圓通院","視開放狀況決定","圓通院"],
+["12:00","松島海鮮午餐、伴手禮","可改選一般海鮮餐廳","松島海岸 海鮮"],
+["14:00","JR 返回仙台","約 40 分","松島海岸站"],
+["14:45","仙台市區購物","S-PAL、PARCO、Clis Road、名掛丁、一番町","S-PAL 仙台"]]};
+var D=[
+{t:"Day 1 | 2/14 日",s:"抵達仙台・情人節晚餐",p:[{y:"若入境延誤，優先保留 19:00 晚餐訂位。",s:[
+["14:25","抵達仙台機場","入境、領行李，預留緩衝","仙台機場"],
+["15:30","機場 Access 線往仙台站","約 25 分，含候車步行預留","仙台機場站"],
+["16:30","三井花園飯店辦理入住","15:00 起可入住","三井ガーデンホテル仙台"],
+["17:15","AER 展望台","免費，停留約 15–20 分，步行約 2 分","AER 展望台 仙台"],
+["18:00","仙台站周邊逛街","S-PAL、PARCO，不宜太久","S-PAL 仙台"],
+["19:00","仔虎仙台站前店 米澤牛燒肉","已預約 2 位；靠窗座位僅為偏好，未確認","仔虎 仙台駅前店"]]}]},
+{t:"Day 2 | 2/15 一",s:"藏王樹冰 或 松島＋購物（與 Day 3 互換）",p:[ZAO,MAT]},
+{t:"Day 3 | 2/16 二",s:"藏王樹冰 或 松島＋購物（與 Day 2 互換）",p:[MAT,ZAO],x:["18:30","晚餐：善治郎牛舌","尚未訂位；牛舌通店不收預約，需預留排隊時間","善治郎 仙台站 牛たん通り","待預約"]},
+{t:"Day 4 | 2/17 三",s:"牛舌午餐・銀山溫泉夜景",p:[{y:"本日最需核對交通：銀山回程巴士、大石田到山形、山形到仙台。以下皆為候選班次，不可視為已訂票。",s:[
+["11:30","牛たん料理 閣 三越前店","已預約 2 位；牛舌たたき可能晚餐限定，需確認","牛たん料理 閣 三越前店"],
+["12:51","JR 仙山線往山形","候選班次，約 1 小時 20 分，免指定席","仙台站"],
+["14:44","山形新幹線 Tsubasa 至大石田","候選班次，全指定席，約 30 分；或改搭 JR 奧羽本線","山形站","待預約"],
+["15:55","花笠巴士往銀山溫泉","約 36 分，¥1,000，現金、不能用 IC 卡，免預約","大石田站"],
+["16:31","銀山溫泉雪景與夜間點燈","停留約 1 小時 40 分，店家較早打烊","銀山溫泉"],
+["18:10","搭花笠巴士返回大石田","18:10 或 18:21 待核對，提早 30–40 分排隊，不可假設有加班車","銀山溫泉 巴士站"],
+["19:36","JR 奧羽本線返回山形","候選班次，約 50 分","大石田站"],
+["20:30","山形返回仙台","高速巴士（約 20:58）或 JR 仙山線，尚未確認，避免 5–10 分緊迫轉乘","山形站","待預約"]]}]},
+{t:"Day 5 | 2/18 四",s:"朝市・最後購物・返台",p:[{y:"11:00 前退房，預留前往機場與報到時間，購物不要排太晚。",s:[
+["09:00","仙台朝市早餐、買伴手禮","步行或搭市區交通","仙台朝市"],
+["10:30","返回飯店退房","11:00 前，可詢問寄放行李","三井ガーデンホテル仙台"],
+["11:00","仙台站最後採買、午餐","S-PAL 與伴手禮區","S-PAL 仙台"],
+["13:30","仙台機場 Access 線往機場","約 25 分，另預留候車","仙台站"],
+["14:15","機場報到、託運、安檢","BR117 16:15 起飛，19:30 抵達桃園","仙台機場"]]}]}];
+function stop(a){return'<div class="st"><div class="tm">'+a[0]+'</div><h4>'+a[1]+(a[4]?'<span class="rq">'+a[4]+'</span>':'')+'</h4><p>'+a[2]+'</p>'+(a[3]?'<a class="map" target="_blank" rel="noopener" href="'+mp(a[3])+'">📍 Google Maps</a>':'')+'</div>'}
+function show(i,k){var d=D[i],p=d.p[k],s=p.s.slice();
+if(d.x)s=s.concat([d.x]);
+document.getElementById("b"+i).innerHTML='<div class="yl">⚠️ '+p.y+'</div>'+s.map(stop).join("");
+var bs=document.querySelectorAll("#sw"+i+" button");for(var j=0;j<bs.length;j++)bs[j].className=j==k?"on":""}
+document.getElementById("days").innerHTML=D.map(function(d,i){
+return'<div class="dc"><h3>'+d.t+'</h3><div class="sub">'+d.s+'</div>'+(d.p.length>1?'<div class="sw" id="sw'+i+'">'+d.p.map(function(p,k){return'<button type="button" data-d="'+i+'" data-k="'+k+'">'+p.n+'</button>'}).join("")+'</div>':'')+'<div id="b'+i+'"></div></div>'}).join("");
+D.forEach(function(d,i){show(i,0)});
+
+var C=[["📄 證件與票券",["護照（確認效期）","電子機票與訂位紀錄","飯店訂房確認資料","仔虎／閣 餐廳訂位資料","旅遊平安險"]],
+["🧥 冬季保暖衣物",["羽絨或防風防水外套","發熱衣與保暖中層","保暖長褲、防水褲","手套、毛帽、圍巾","防水防滑雪鞋、厚襪","暖暖包、護唇膏、保濕乳液","防滑鞋套或冰爪"]],
+["🔌 日常與電子用品",["手機與充電器、行動電源","相機、備用電池（放內袋保暖）、記憶卡","日本 A 型轉接插頭","eSIM 或日本網路 SIM","日幣現金（銀山巴士需現金）","交通 IC 卡（Suica／PASMO）","個人藥品、口罩","折疊購物袋"]],
+["📝 行前預約待辦",["預約 2/15 藏王巴士來回票","預約 2/16 藏王巴士來回票","確認藏王巴士取消期限與費用","確認善治郎 2/16 分店與營業時間","核對 2/17 全段班次與山形新幹線指定席","確認山形返仙台末班車","出發前 3–5 天比較藏王山頂天氣","確認 BR117 報到時間"]]];
+var K="sendai2027_check",S={};
+try{S=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){S={}}
+function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
+function drawC(){var tot=0,n=0;
+document.getElementById("cl").innerHTML=C.map(function(c,i){return'<div class="box"><b>'+c[0]+'</b>'+c[1].map(function(t,j){var id=i+"_"+j,on=!!S[id];tot++;if(on)n++;
+return'<label class="ck'+(on?' done':'')+'"><input type="checkbox" data-id="'+id+'"'+(on?' checked':'')+'><span>'+t+'</span></label>'}).join("")+'</div>'}).join("");
+var pc=tot?Math.round(n*100/tot):0;document.getElementById("pt").textContent="已完成 "+n+" / "+tot+" 項 ("+pc+"%)";document.getElementById("pb").style.width=pc+"%"}
+drawC();
+document.getElementById("rs").onclick=function(){if(confirm("確定重設全部勾選？")){S={};save();drawC()}};
+
+var tips=[
+["🛂 護照","效期建議至少 6 個月以上；帶紙本或電子機票與訂房資料。"],
+["💴 日幣現金","銀山溫泉巴士單程 ¥1,000 僅收現金，小店與置物櫃也常需現金。"],
+["💊 常備藥品","腸胃藥、感冒藥、止痛藥與個人藥品。"],
+["🧾 最新退稅規定","日本退稅制度自 2026 年 11 月起改為「先付稅、離境時辦理退稅」。實際規定依店家與官方公告，請出發前再確認，並保留護照與購物單據。"]];
+document.getElementById("tipList").innerHTML=tips.map(function(t){return'<div class="tip"><button type="button">'+t[0]+'</button><div class="body">'+t[1]+'</div></div>'}).join("");
+document.addEventListener("click",function(e){var b=e.target.closest(".tip>button");if(b)b.parentNode.classList.toggle("open");
+var s=e.target.closest(".sw button");if(s)show(+s.dataset.d,+s.dataset.k)});
+document.addEventListener("change",function(e){var c=e.target;if(c.dataset&&c.dataset.id){if(c.checked)S[c.dataset.id]=1;else delete S[c.dataset.id];save();drawC()}});
+
+var T=new Date("2027-02-14T10:15:00+08:00");
+function tick(){var s=Math.max(0,Math.floor((T-Date.now())/1000)),v=[[Math.floor(s/86400),"天"],[Math.floor(s%86400/3600),"時"],[Math.floor(s%3600/60),"分"],[s%60,"秒"]];
+document.getElementById("cd").innerHTML=v.map(function(x){return"<div><b>"+(x[1]=="天"?x[0]:("0"+x[0]).slice(-2))+"</b><span>"+x[1]+"</span></div>"}).join("")}
+tick();setInterval(tick,1000);
+
+var WX=document.getElementById("wx");
+function avg(){WX.innerHTML='<div class="wx"><div>仙台<b>-2~6°C</b>2月平均</div><div>藏王山頂<b>-12~-5°C</b>2月估計</div></div><p class="note">尚未進入預報日期範圍（約出發前 16 天），顯示 2 月平均氣溫。降雪機率高，請查藏王山頂預報。</p>'}
+fetch("https://api.open-meteo.com/v1/forecast?latitude=38.27&longitude=140.87&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FTokyo&start_date=2027-02-14&end_date=2027-02-18")
+.then(function(r){return r.json()}).then(function(j){
+if(!j.daily||!j.daily.time||j.daily.temperature_2m_max[0]==null)return avg();
+WX.innerHTML='<div class="wx">'+j.daily.time.map(function(d,i){return"<div>"+d.slice(5)+"<b>"+Math.round(j.daily.temperature_2m_min[i])+"~"+Math.round(j.daily.temperature_2m_max[i])+"°C</b>☔ "+(j.daily.precipitation_probability_max[i]||0)+"%</div>"}).join("")+"</div><p class='note'>仙台市區預報，藏王山頂請另查。</p>"
+}).catch(avg);
+</script>
+</body>
+</html>
